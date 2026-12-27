@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  /><title>Script Reader — Cue desk</title
+  ><link rel="stylesheet" href="style.css" />
+  <header>
+    <h1>◉◉ &nbsp; Script Reader</h1>
+    <span>SR–01 &nbsp; / &nbsp; MONO &nbsp; 22.05 kHz</span>
+  </header>
+  <main>
+    <section>
+      <div class="bar">
+        <b id="title">Guided practice</b><output id="clock">00:00</output>
+      </div>
+      <canvas
+        width="1800"
+        height="240"
+        aria-label="Narration waveform and numbered cue markers"
+      ></canvas>
+      <audio controls></audio>
+      <div class="bar">
+        <button id="back">↤ Start</button><button id="play">▶ Play</button
+        ><span id="state" role="status">Loading tape…</span
+        ><button id="wav">↓ WAV</button><button id="csv">CSV</button
+        ><button id="json">JSON</button>
+      </div>
+    </section>
+    <div class="bar">
+      <label
+        >Import script <input id="load" type="file" accept=".csv,.json"
+      /></label>
+      <label>Bed MP3 <input type="file" id="bed" accept=".mp3" /></label
+      ><button id="clear">Clear bed</button>
+      <select id="voice" aria-label="Voice">
+        <option value="archive">Original + eSpeak</option>
+        <option value="local">eSpeak only</option>
+      </select>
+    </div>
+    <p>
+      Start times in milliseconds. Gaps are silence. Edited lines use a local
+      synthetic voice. Red marks overlapping cues.
+    </p>
+    <article></article>
+    <div class="bar">
+      <button id="add">＋ Add cue</button
+      ><button id="example">Restore example</button>
+    </div>
+  </main>
+  <script type="module" src="app.js"></script>
+</html>
