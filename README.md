@@ -6,7 +6,7 @@ Turn a timed CSV or JSON script into a spoken recording, a cue sheet and editabl
 
 [![Moving a narration cue reveals an overlap, then the playhead advances across the waveform.](preview.gif)](https://iskornienko.github.io/script-reader/)
 
-**Project history** · Ivan Kornienko built the original 2018 project before using generative AI. The current edition was cleaned up and expanded with AI assistance.
+> **Just for fun** · I created this repo on May 28, 2018, before I used generative AI. I gave it a quick AI-assisted cleanup for fun, without checking whether the idea is still relevant or useful. Treat it as a playground.
 
 Press Play to hear the seven original guided-practice clips. Change the second cue to 6000 ms to see an overlap. Move it back to 10000 ms and export WAV, CSV or JSON. New lines use an offline synthetic voice.
 
