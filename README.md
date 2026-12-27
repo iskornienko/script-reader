@@ -2,9 +2,11 @@
 
 Turn a timed CSV or JSON script into a spoken recording, a cue sheet and editable playback metadata.
 
-**Project history** · Ivan Kornienko built the original 2018 project before using generative AI. The current edition was cleaned up and expanded with AI assistance.
+**[▶ Open the narration editor](https://iskornienko.github.io/script-reader/)** · [Still preview](preview.png)
 
-![Script Reader running in Chromium](preview.png)
+[![Moving a narration cue reveals an overlap, then the playhead advances across the waveform.](preview.gif)](https://iskornienko.github.io/script-reader/)
+
+**Project history** · Ivan Kornienko built the original 2018 project before using generative AI. The current edition was cleaned up and expanded with AI assistance.
 
 Press Play to hear the seven original guided-practice clips. Change the second cue to 6000 ms to see an overlap. Move it back to 10000 ms and export WAV, CSV or JSON. New lines use an offline synthetic voice.
 
@@ -17,7 +19,7 @@ npm ci
 npm start
 ```
 
-Open [localhost on port 4173](http://127.0.0.1:4173). The static build also works at the [Pages address](https://iskornienko.github.io/script-reader/) once the deployment workflow is enabled and has run.
+Open [localhost on port 4173](http://127.0.0.1:4173).
 
 ### Render without a browser
 
@@ -47,6 +49,6 @@ npx playwright install chromium
 npm test
 ```
 
-The suite builds `dist/`, checks core behavior and runs Chromium against the built application. Use `CAPTURE=1 npm test` to refresh the preview. Pull requests run verification. For deployment, choose GitHub Actions as the Pages source and run the experience workflow on the default branch.
+The suite builds `dist/`, checks core behavior and runs Chromium against the built application. Use `CAPTURE=1 npm test` to refresh the still preview. Pull requests run verification. The published demo uses the static build on `gh-pages`. To switch to automatic deployment on default-branch updates, select GitHub Actions as the Pages source and run the experience workflow.
 
 [Earlier implementation · AWS Polly and Google voice adapters](https://github.com/iskornienko/script-reader/tree/d0be1c8e6f20be5e640b98255aa89bd12ea1bc14) · Original code is covered by [MIT](LICENSE). Cached speech remains subject to the original provider terms. The separately loaded [eSpeak NG package](https://github.com/echogarden-project/espeak-ng-emscripten) is GPL-3.0. Its license ships with the browser build.
