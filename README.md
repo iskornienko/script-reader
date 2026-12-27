@@ -2,6 +2,8 @@
 
 Turn a timed CSV or JSON script into a spoken recording, a cue sheet and editable playback metadata.
 
+**Project history** · Ivan Kornienko built the original 2018 project before using generative AI. The current edition was cleaned up and expanded with AI assistance.
+
 ![Script Reader running in Chromium](preview.png)
 
 Press Play to hear the seven original guided-practice clips. Change the second cue to 6000 ms to see an overlap. Move it back to 10000 ms and export WAV, CSV or JSON. New lines use an offline synthetic voice.

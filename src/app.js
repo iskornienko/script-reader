@@ -57,6 +57,7 @@ function status(message) {
 async function refresh() {
   const token = ++version;
   audio.pause();
+  $("#play").textContent = "▶ Play";
   audio.hidden = true;
   for (const b of document.querySelectorAll("section button"))
     b.disabled = true;
